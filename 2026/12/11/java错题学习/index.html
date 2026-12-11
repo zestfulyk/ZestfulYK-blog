@@ -1,0 +1,314 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>java错题学习 | ZestfulYK的Blog</title><meta name="author" content="ZestfulYK"><meta name="copyright" content="ZestfulYK"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="仔细阅读会发现，这个其实java是期中考试的错题学习 2、下列说法不正确的是(     )A. 一个java源程序经过编译后，得到的文件扩展名一定是.class。B. 一个java源程序编译通过后，得到的结果文件数也只有一个。C. 一个java源程序编译通过后，得到的结果文件数可能有多个。D. 一个java源程序编译通过后，不一定能用java解释器执行。 java编译时对每一个类生成一个.clas">
+<meta property="og:type" content="article">
+<meta property="og:title" content="java错题学习">
+<meta property="og:url" content="https://zestfulyk.github.io/ZestfulYK-blog/2026/12/11/java%E9%94%99%E9%A2%98%E5%AD%A6%E4%B9%A0/index.html">
+<meta property="og:site_name" content="ZestfulYK的Blog">
+<meta property="og:description" content="仔细阅读会发现，这个其实java是期中考试的错题学习 2、下列说法不正确的是(     )A. 一个java源程序经过编译后，得到的文件扩展名一定是.class。B. 一个java源程序编译通过后，得到的结果文件数也只有一个。C. 一个java源程序编译通过后，得到的结果文件数可能有多个。D. 一个java源程序编译通过后，不一定能用java解释器执行。 java编译时对每一个类生成一个.clas">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://zestfulyk.github.io/ZestfulYK-blog/images/avatar.png">
+<meta property="article:published_time" content="2026-12-11T03:23:22.000Z">
+<meta property="article:modified_time" content="2026-12-11T03:24:32.232Z">
+<meta property="article:author" content="ZestfulYK">
+<meta property="article:tag" content="java">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://zestfulyk.github.io/ZestfulYK-blog/images/avatar.png"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "java错题学习",
+  "url": "https://zestfulyk.github.io/ZestfulYK-blog/2026/12/11/java%E9%94%99%E9%A2%98%E5%AD%A6%E4%B9%A0/",
+  "image": "https://zestfulyk.github.io/ZestfulYK-blog/images/avatar.png",
+  "datePublished": "2026-12-11T03:23:22.000Z",
+  "dateModified": "2026-12-11T03:24:32.232Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "ZestfulYK",
+      "url": "https://zestfulyk.github.io/ZestfulYK-blog"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/ZestfulYK-blog/images/avatar.png"><link rel="canonical" href="https://zestfulyk.github.io/ZestfulYK-blog/2026/12/11/java%E9%94%99%E9%A2%98%E5%AD%A6%E4%B9%A0/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="stylesheet" href="/ZestfulYK-blog/css/index.css?v=5.5.2"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/ZestfulYK-blog/',
+  algolia: undefined,
+  localSearch: {"path":"/ZestfulYK-blog/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.12.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'java错题学习',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'post'
+}</script><!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.0.0"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/ZestfulYK-blog/images/avatar.png" onerror="this.onerror=null;this.src='/ZestfulYK-blog/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/ZestfulYK-blog/archives/"><div class="headline">文章</div><div class="length-num">70</div></a><a href="/ZestfulYK-blog/tags/"><div class="headline">标签</div><div class="length-num">13</div></a><a href="/ZestfulYK-blog/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/friends/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/ZestfulYK-blog/"><span class="site-name">ZestfulYK的Blog</span></a><a class="nav-page-title" href="/ZestfulYK-blog/"><span class="site-name">java错题学习</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/friends/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">java错题学习</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-11T03:23:22.000Z" title="发表于 2026-12-11 11:23:22">2026-12-11</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-11T03:24:32.232Z" title="更新于 2026-12-11 11:24:32">2026-12-11</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><p>仔细阅读会发现，这个其实java是期中考试的错题学习</p>
+<p>2、下列说法不正确的是(     )<br>A. 一个java源程序经过编译后，得到的文件扩展名一定是.class。<br>B. 一个java源程序编译通过后，得到的结果文件数也只有一个。<br>C. 一个java源程序编译通过后，得到的结果文件数可能有多个。<br>D. 一个java源程序编译通过后，不一定能用java解释器执行。</p>
+<p>java编译时对每一个类生成一个.class文件，所以可能不止一个</p>
+<p>缺少Main方法的确实不一定能执行</p>
+<hr>
+<p>4、对于Java字符串，描述错误的是（       ）。<br>A) 字符串使用频繁，属于常用的基本数据类型<br>B) 字符串对象可以用StringBuffer类生成<br>C) 字符串的长度可通过length()方法获取<br>D) 字符串的字符可通过索引访问</p>
+<p>基本数据类型不包括String，这个算一个类</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">byte</span> <span class="type">short</span> <span class="type">int</span> <span class="type">long</span> <span class="type">float</span> <span class="type">double</span> <span class="type">char</span> <span class="type">boolean</span></span><br></pre></td></tr></table></figure>
+<p>使用charAt也算索引访问吧，没招了</p>
+<hr>
+<p>5、下列程序编译后的运行结果是（       ）。</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">Plant</span>&#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="title function_">Plant</span><span class="params">()</span>&#123;</span><br><span class="line">         System.out.print(<span class="string">&quot;Plant&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Camphor</span> <span class="keyword">extends</span> <span class="title class_">Plant</span>&#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="title function_">Camphor</span><span class="params">()</span>&#123;</span><br><span class="line">         System.out.print(<span class="string">&quot;Camphor&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span>&#123;</span><br><span class="line">         <span class="type">Plant</span> <span class="variable">p</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Camphor</span>();</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>A) Camphor       B) CamphorPlant        C)PlantCamphor         D) Plant</p>
+<p>不管怎么样，都会调用父类的构造函数，这一点和C++其实是一样的，当然java也有其他的构造方法，比如构造方法调用构造方法这种。</p>
+<hr>
+<p>6、下列循环语句中，不能正确打印出1到10的整数的是（       ）。</p>
+<p>A) <code>for (int i = 1; i &lt;= 10; i++) System.out.println(i);</code><br>B) <code>for (double i = 0.25; i &lt;= 2.5; i+=0.25) System.out.println((int)(i*4));</code><br>C) <code>for (int i = 1; i &lt;= 22/2.2; i++) System.out.println(i);</code><br>D) <code>for (double i = 0.5; i &lt;= 5; i+=0.5) System.out.println((int)i*2);</code></p>
+<p>这里其实有一个坑，那就是前面加上<code>(int)</code>表示的是先转换前面的，然后再去乘以2，所以D会得到神秘结果，这一点其实也是和C++相似的，这题的关键点根本不是前面的循环条件。。。<br><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">(<span class="type">int</span>) i*<span class="number">2</span>    <span class="comment">// 先截断，再乘</span></span><br><span class="line">(<span class="type">int</span>)(i*<span class="number">2</span>)   <span class="comment">// 先乘，再截断</span></span><br></pre></td></tr></table></figure></p>
+<hr>
+<p>8、以下代码运行结果是（          ）。</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Test</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> &#123;</span><br><span class="line">        <span class="type">String</span> <span class="variable">s</span> <span class="operator">=</span> <span class="string">&quot;Hello&quot;</span>;</span><br><span class="line">        s.concat(<span class="string">&quot; World&quot;</span>);</span><br><span class="line">        System.out.println(s);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>A. <code>Hello</code>    B. <code>Hello World</code>    C. 编译错误    D. <code>null</code></p>
+<ul>
+<li><strong>对象是否可变</strong>，决定能不能通过引用修改该对象的内容。<code>String</code> 不可变，<code>StringBuilder</code> 可变。</li>
+<li><strong>Java 按值传参</strong>，决定在方法内给参数重新赋值，不会改变调用者变量保存的引用。</li>
+</ul>
+<p>第二句和我原来的理解一致，第一句是新内容</p>
+<hr>
+<p>15、以下代码如果要通过编译，下列错误的说法是（         ）。<br><figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">1) import java.io.IOException;</span><br><span class="line">2) public class Test &#123; </span><br><span class="line">3)    public void f1() throws IOException &#123; &#125;</span><br><span class="line">4)    public void f2() &#123;</span><br><span class="line">5)        try &#123; f1(); &#125;</span><br><span class="line">6)        catch(Exception e1)   &#123;System.out.println(e1.getMessage());&#125;</span><br><span class="line">7)        catch(IOException e2) &#123;System.out.println(e2.getMessage());&#125;</span><br><span class="line">8)    &#125;</span><br><span class="line">3) &#125;</span><br></pre></td></tr></table></figure></p>
+<p>A. 删除第6行                    B. 将第6行与第7行换位   </p>
+<p>C. 删除第7行                      D. 去掉第3行的<code>throws IOException</code></p>
+<p>catch从上往下匹配，子类异常在前，父类异常在后，并且要是会抛出异常，必须有try catch语句接应</p>
+<p>删掉6或者7，都能接收到错误，父类也能接收到子类的错误，去掉throw，顺序问题还是存在，所以报错</p>
+<hr>
+<p>18、为使下面的程序编译通过，以下说法正确的是<br><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">1. public class ExceptionTest &#123;</span><br><span class="line">2.    public void runTest() throws Exception &#123;&#125;</span><br><span class="line">3.    public void test()</span><br><span class="line">4.    &#123;</span><br><span class="line">5.        runTest();</span><br><span class="line">6.    &#125;</span><br><span class="line">7. &#125;</span><br></pre></td></tr></table></figure></p>
+<p>A.第3行改为<code>public void test() throws Exception</code><br>B. 第3行改为<code>public void test() catch(Exception e)</code><br>C. 第5行改为<code>runTest() throws Exception;</code><br>D. 第5行改为<code>try { runTest(); } catch (Exception e){ }</code></p>
+<p>A也是正确的，此处的意思是，你可以不解决这个问题，继续向外传播，让更外层的程序来帮你擦屁股，D自然是正确</p>
+<hr>
+<p>19</p>
+<p>重载是同名不同参数，重写是子类对于父类的方法重新写，别记错了</p>
+<p>写程序时使用的<code>@Override</code>就是这么来的</p>
+<hr>
+<p>20</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">interface A &#123;</span><br><span class="line">    public int getValue();</span><br><span class="line">&#125;</span><br><span class="line">class B implements A &#123;</span><br><span class="line">    public int getValue() &#123;</span><br><span class="line">        return 1;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line">class C extends B &#123;</span><br><span class="line">    // 此处插入代码</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>插入<code>public void add(A a) {a.getValue();}</code>是可以编译运行的，因为A中有这个方法</p>
+<p>但是A不能实例化，所以会运行时报错</p>
+<p>不报错是因为，这里只是打算传入一个A的引用变量，而不是打算生成一个，所以检查不出来</p>
+<hr>
+<p>21、已知有一个抽象类和2个接口的代码如下：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">abstract class Animal &#123; public abstract void eat(); &#125;</span><br><span class="line">interface Flyable &#123; void fly(); &#125;</span><br><span class="line">interface Swimmable &#123; void swim(); &#125;</span><br></pre></td></tr></table></figure>
+<p>以下代码能通过编译的是（     ）</p>
+<p>A. <code>interface TestInterface1 extends Flyable,Swimmable{}</code><br>B.<code>interface TestInterface2 extends Animal{}</code><br>C. <code>abstract class TestAbstract1 extends Animal{}</code><br>D. <code>abstract class TestAbstract2 extends Animal { public void eat(){} }</code><br>E. <code>abstract class TestAbstract3 extends Animal implements Flyable,Swimmable {}</code><br>F. <code>class TestAbstract4 implements Flyable{}</code></p>
+<p>ACDE</p>
+<blockquote>
+<p>规则：</p>
+<ul>
+<li><strong>接口可以继承多个接口，但不能继承类。</strong></li>
+<li><strong>抽象类可以暂时不实现继承来的抽象方法；非抽象类必须提供这些方法的实现。</strong></li>
+<li><strong>抽象类可以包含普通方法，也可以一个抽象方法都没有。</strong></li>
+</ul>
+</blockquote>
+<p>F不满足第二条，因为他没有实现，虽然类名含有了<code>Abstract</code></p>
+<p>D可以选择，算重写</p>
+<hr>
+<p>23、类Main1、Main2的部分代码定义如下，以下哪些方法能在Main2中？（        ）</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">Main1</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">aMethod</span><span class="params">()</span> &#123; &#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="keyword">class</span> <span class="title class_">Main2</span> <span class="keyword">extends</span> <span class="title class_">Main1</span> &#123;</span><br><span class="line">    <span class="comment">//在此处插入代码</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>A. <code>public void aMethod() { }</code><br>B. <code>protected void aMethod(int i) { }</code><br>C. <code>public final void aMethod( ) { }</code><br>D. <code>public static void aMethod() { }</code><br>E. <code>void aMethod() { }</code><br>F. <code>void anotherMethod() { }</code></p>
+<p>ABCF</p>
+<p>B这里算另一个方法了，因为参数变化了，所以说，看似访问权限降低了，实则只是个陷阱</p>
+<p>C选项<code>final</code>允许出现，表示后面不允许重写，这不算访问权限变小</p>
+<ul>
+<li><strong>父类方法有 <code>final</code></strong>：当前子类不能重写它。</li>
+<li><strong>当前子类重写时加 <code>final</code></strong>：本次重写合法，禁止后续子类继续重写。</li>
+</ul>
+<p>D选项<strong>重写实例方法时，不能把它改成 <code>static</code>。</strong></p>
+<ul>
+<li><strong>重写（Override）规则</strong>：方法名、参数列表相同；返回值兼容；访问权限不能变小；不能重写 <code>final</code> 方法；不能用 <code>static</code> 重写实例方法。</li>
+<li><strong>重载（Overload）规则</strong>：方法名相同，参数列表不同（个数、类型、顺序），与返回值、修饰符无关。</li>
+</ul>
+<hr>
+<p>25、根据以下代码，说法正确的是（          ）<br><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">Shape</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="type">double</span> r=<span class="number">1.0</span>;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">draw</span><span class="params">()</span> &#123;</span><br><span class="line">        System.out.println(<span class="string">&quot;绘制形状&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="keyword">class</span> <span class="title class_">Circle</span> <span class="keyword">extends</span> <span class="title class_">Shape</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="type">double</span> r=<span class="number">2.0</span>;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">draw</span><span class="params">()</span> &#123;</span><br><span class="line">        System.out.println(<span class="string">&quot;绘制圆形&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">calculateArea</span><span class="params">()</span> &#123;</span><br><span class="line">        System.out.println(<span class="string">&quot;计算圆面积&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Test</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> &#123;</span><br><span class="line">        <span class="type">Shape</span> <span class="variable">s</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Circle</span>();</span><br><span class="line">        <span class="comment">//此处可插入代码</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure></p>
+<p>A. 如果在Test类中插入代码<code>s.draw();</code>则输出“绘制圆形”<br>B. 如果在Test类中插入代码<code>s.draw();</code>则输出“绘制形状”<br>C. 如果在Test类中插入代码<code>s.calculateArea();</code>则输出“计算圆面积”<br>D. 如果在Test类中插入代码<code>s.calculateArea();</code>则编译会出错<br>E. 如果在Test类中插入代码<code>System.out.println(s.r);</code>则输出2.0<br>F. 如果在Test类中插入代码<code>System.out.println(s.r);</code>则输出1.0</p>
+<p>之前理解的重写规则还是正确的，并且编译还是先检查圆是不是形状，但是最逆天的来了</p>
+<p>运行时字段是不会看你的重写的，而是根据你的引用值来选择输出哪个</p>
+<p><strong>字段访问不采用实例方法重写时的动态绑定规则，而根据引用的编译时类型确定访问哪个字段。</strong></p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">Circle</span> <span class="variable">c</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Circle</span>();</span><br><span class="line"><span class="type">Shape</span> <span class="variable">s</span> <span class="operator">=</span> c;</span><br><span class="line"></span><br><span class="line">System.out.println(s.r); <span class="comment">// 1.0：访问 Shape.r</span></span><br><span class="line">System.out.println(c.r); <span class="comment">// 2.0：访问 Circle.r</span></span><br><span class="line"></span><br><span class="line">s.draw(); <span class="comment">// 绘制圆形</span></span><br><span class="line">c.draw(); <span class="comment">// 绘制圆形</span></span><br></pre></td></tr></table></figure>
+<hr>
+<p>27、仔细阅读下面的程序代码，以下说法正确的是（         ）</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Test</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> &#123;</span><br><span class="line">        <span class="keyword">try</span> &#123;</span><br><span class="line">            method1();</span><br><span class="line">            System.out.print(<span class="number">1</span>);</span><br><span class="line">        &#125; <span class="keyword">catch</span> (NullPointerException e) &#123;</span><br><span class="line">            System.out.print(<span class="number">2</span>);</span><br><span class="line">        &#125; <span class="keyword">finally</span> &#123;</span><br><span class="line">            System.out.print(<span class="number">3</span>);</span><br><span class="line">        &#125;</span><br><span class="line">        System.out.print(<span class="number">4</span>);</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">static</span> <span class="keyword">void</span> <span class="title function_">method1</span><span class="params">()</span> &#123;</span><br><span class="line">        <span class="keyword">try</span> &#123;</span><br><span class="line">            <span class="type">int</span> <span class="variable">num</span> <span class="operator">=</span> <span class="number">10</span> / <span class="number">0</span>;</span><br><span class="line">            System.out.print(<span class="number">5</span>);</span><br><span class="line">        &#125; <span class="keyword">catch</span> (ArithmeticException e) &#123;</span><br><span class="line">            System.out.print(<span class="number">6</span>);</span><br><span class="line">            <span class="keyword">return</span>;</span><br><span class="line">        &#125; <span class="keyword">finally</span> &#123;</span><br><span class="line">            <span class="type">String</span> <span class="variable">str</span> <span class="operator">=</span> <span class="literal">null</span>;</span><br><span class="line">            str.length();</span><br><span class="line">            System.out.print(<span class="number">7</span>);</span><br><span class="line">        &#125;</span><br><span class="line">        System.out.print(<span class="number">8</span>);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>A．该代码会出现编译错误，因为异常类型不匹配<br>B．该代码能正常编译运行，输出结果为：6234<br>C．该代码能正常编译运行，输出结果为：634<br>D．该代码能正常编译运行，输出结果为：6734<br>E.   该代码能正常编译，运行时输出63后再报异常错误<br>F.   该代码能正常编译，运行时输出673后再报异常错误</p>
+<p>java的规则，真正返回之前，会执行finally，然后接下来再是前面提到的，里面处理不了这个bug，所以交给外面一层去处理异常</p>
+<hr>
+<p>28</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>操作</th>
+<th>C++</th>
+<th>Java</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数组访问</td>
+<td><code>arr[i]</code></td>
+<td><code>arr[i]</code></td>
+</tr>
+<tr>
+<td>动态数组读取</td>
+<td><code>v[i]</code></td>
+<td><code>list.get(i)</code></td>
+</tr>
+<tr>
+<td>动态数组修改</td>
+<td><code>v[i] = x</code></td>
+<td><code>list.set(i, x)</code></td>
+</tr>
+<tr>
+<td>动态数组末尾添加</td>
+<td><code>v.push_back(x)</code></td>
+<td><code>list.add(x)</code></td>
+</tr>
+<tr>
+<td>映射查询</td>
+<td><code>mp[key]</code> 或 <code>mp.at(key)</code></td>
+<td><code>map.get(key)</code></td>
+</tr>
+<tr>
+<td>映射添加或修改</td>
+<td><code>mp[key] = value</code></td>
+<td><code>map.put(key, value)</code></td>
+</tr>
+<tr>
+<td>字符串读取字符</td>
+<td><code>s[i]</code></td>
+<td><code>s.charAt(i)</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>总之java不能使用C++的那种简单操作</p>
+<p>还有map不会默认构造，会返回null</p>
+<hr>
+<p>29、仔细阅读下面的代码，以下说法正确的是（        ）。</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">abstract</span> <span class="keyword">class</span> <span class="title class_">AbstractClassA</span> &#123;</span><br><span class="line">    <span class="keyword">abstract</span> <span class="keyword">void</span> <span class="title function_">methodA</span><span class="params">()</span>;</span><br><span class="line">    <span class="keyword">void</span> <span class="title function_">commonMethod</span><span class="params">()</span> &#123;</span><br><span class="line">        System.out.println(<span class="string">&quot;Common method in AbstractClassA.&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="keyword">interface</span> <span class="title class_">InterfaceB</span> &#123;</span><br><span class="line">    <span class="keyword">void</span> <span class="title function_">methodB</span><span class="params">()</span>;</span><br><span class="line">&#125;</span><br><span class="line"><span class="keyword">interface</span> <span class="title class_">InterfaceC</span> <span class="keyword">extends</span> <span class="title class_">AbstractClassA</span>,InterfaceB &#123;</span><br><span class="line">    <span class="keyword">void</span> <span class="title function_">methodC</span><span class="params">()</span>;</span><br><span class="line">&#125;</span><br><span class="line"><span class="keyword">class</span> <span class="title class_">ConcreteClass</span> <span class="keyword">extends</span> <span class="title class_">AbstractClassA</span> <span class="keyword">implements</span> <span class="title class_">InterfaceC</span> &#123;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">methodA</span><span class="params">()</span> &#123;</span><br><span class="line">        System.out.println(<span class="string">&quot;methodA.&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">void</span> <span class="title function_">methodC</span><span class="params">()</span> &#123;</span><br><span class="line">        System.out.println(<span class="string">&quot;methodC.&quot;</span>);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>A.以上程序能正常编译<br>B. 接口InterfaceB中的方法methodB前面缺少abstract<br>C.接口InterfaceC不能继承类AbstractClassA<br>D.类ConcreteClass中未实现接口InterfaceC继承InterfaceB的methodB方法</p>
+<p>还是这个问题，具体类没有实现全部的功能</p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://zestfulyk.github.io/ZestfulYK-blog">ZestfulYK</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://zestfulyk.github.io/ZestfulYK-blog/2026/12/11/java%E9%94%99%E9%A2%98%E5%AD%A6%E4%B9%A0/">https://zestfulyk.github.io/ZestfulYK-blog/2026/12/11/java%E9%94%99%E9%A2%98%E5%AD%A6%E4%B9%A0/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://zestfulyk.github.io/ZestfulYK-blog" target="_blank">ZestfulYK的Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/ZestfulYK-blog/tags/java/">java</a></div><div class="post-share"><div class="social-share" data-image="/ZestfulYK-blog/images/avatar.png" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/ZestfulYK-blog/2026/11/18/CCPC%E8%8D%86%E5%B7%9E%E5%9B%9E%E9%A1%BE/" title="CCPC荆州回顾"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">CCPC荆州回顾</div></div><div class="info-2"><div class="info-item-1">前言队名:申请查询队友DPS(Donation Per Session) 时间:2026.11.15 题目质量:比前两站高,补题补爽了 赛站体验:不赖 热身赛总共有四题,后面三题难度都不小,我补了三题 题目都是原题,链接放在这里 链接:ABCD A这个纯水题,给了公式,然后为了让两种情况下抽到相等的概率都最接近 所以两者都一样就是最小概率了 B构造好题,正好可以用来练习构造题的关键思路:理论下限,以及能否一定达到 这题如果不仔细分析的话,很容易掉进二分的陷阱,然后只会往这个点所在的区域细分. 但是,试一试这个反例 18 8 1 3 发现先生成2 6更优 这就说明上面的思路是错误的了 分析理论下限每一轮,必然能让最小单位变为原来的一半,所以理论上,如果最小单位是初始的$2^p$分之1,答案就是p 证明下限可达每一轮,只要和初始存在的四个点交互就行了,其实试一试,发现在线段上,取到特定点其实也是可以这么做的. 所以这样代码就简单了,倒着枚举就行,$O(max(log\ A,log\ B))$ 参考代码唯一注意点是0的特判 1234567891011121314151617181920...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/ZestfulYK-blog/2026/10/22/java4/" title="java4"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-10-22</div><div class="info-item-2">java4</div></div><div class="info-2"><div class="info-item-1">Java 笔记 4:接口、继承的坑、数组、String 与 Object 本篇由课堂速记整理扩写。主线是:接口(interface)是「能力的规范」,继承是「代码的复用」,而数组/String/Object 是 Java 里最容易在 ==、null 上翻车的三块基础设施。  目录 接口 interface implements:实现接口 接口里的 default / static / private 方法 Comparable:最常用的内置接口 继承:三个经典问题 数组 String Object:Java 的「宙斯」 本篇易错点清单   接口 interface是什么接口用来定义一组方法(规范/契约),告诉外界「实现我的类一定具备这些能力」,但接口本身不关心怎么实现。 123public interface Flyable &#123;    void fly();          // 抽象方法,隐式 public abstract&#125; 课堂上说它「是一种抽象类」,这是便于理解的类比,不是语法事实:      抽象类 abstract class 接口 interf...</div></div></div></a><a class="pagination-related" href="/ZestfulYK-blog/2026/10/16/java%E7%AC%94%E8%AE%B01/" title="java笔记1"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-10-16</div><div class="info-item-2">java笔记1</div></div><div class="info-2"><div class="info-item-1">123456public class Helloworld&#123;	public static void main(String[] args)&#123;//程序入口 		String s=&quot;ZJUT&quot;;		System.out.println(s);	&#125;&#125; 编译方式: 1javac XXX.java 1java XXX 下面那个不要后缀 命名规范常量大写变量方法小驼峰类名接口大驼峰 类型空间java的char16位bool 8位(方便管理) 强制转换若是大类型转小类型,比如long转int,得到低的位 例如:12int a=260;byte b=a;取低8位,所以b=4 值的比较12345String str1=new String(&quot;1&quot;);String str2=new String(&quot;1&quot;);String str3=str1;str3==str1// falsestr2==str1// true 这里生成的叫做引用类型 要比较里面的内容的话,需要使用equals函数 1str1.equa...</div></div></div></a><a class="pagination-related" href="/ZestfulYK-blog/2026/10/19/java%E7%AC%94%E8%AE%B02/" title="java笔记2"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-10-19</div><div class="info-item-2">java笔记2</div></div><div class="info-2"><div class="info-item-1">Final关键字int用在int,作用类似const 1final a=1; 数组用在数组,表示的是不变的指针,一旦申请了内存,就不能再修改其指向  final 锁的是“数组引用”，不是“数组内容”。  123final int[] arr=&#123;1,2,3&#125;;arr[0]=99;              //  可以改元素arr=new int[]&#123;4,5&#125;;     //  不能改引用 同样的,数组长度也是不能修改的,因为这也相当于修改数组的引用 类表示之后不允许使用这个类来继承 toString输出一个对象的所有信息,可以自定义 比如 123public toString()&#123;	return super.toString()+&quot;n\radius=&quot;+radius;&#125; super继承的上一级,用于调用上一级的函数 比如:super.XXX(),super(),表示上一级的函数或者上一级的构造函数 如果使用的是构造函数,必须出现在子构造函数的第一行,且不能再用this来构造 同样的,也能访问上一级的成...</div></div></div></a><a class="pagination-related" href="/ZestfulYK-blog/2026/10/08/%E6%80%8E%E4%B9%88%E4%BF%9D%E8%AF%81%E4%B8%80%E4%B8%AA%E7%B1%BB%E6%9C%80%E5%A4%9A%E4%BA%A7%E7%94%9F%E4%B8%80%E4%B8%AA%E5%AE%9E%E4%BE%8B/" title="怎么保证一个类最多产生一个实例"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-10-08</div><div class="info-item-2">怎么保证一个类最多产生一个实例</div></div><div class="info-2"><div class="info-item-1">问题的标注阐释这个问题的标准名称是单例模式 我让AI生成了一段标准的描述:  在同一个 JVM 进程、同一个类加载器下，如何设计一个类，使得它在运行期最多只会被实例化一次，并且外界只能通过一个统一入口获取这个唯一实例？如果还要考虑多线程、反射、序列化等情况，又该如何防止产生第二个实例？  上课提到,所有问题都应该逐步思考,而不是直接获取答案 (这大概就是学习的乐趣所在) 那么接下来我就把我的思考过程写下来,给大家一些提示,逐步推导实现 外部禁止构造首先需要实现的是这个,外部要是能随手new出一个新对象,显然直接任务失败 那么怎么才能防止外部的构造呢? 回忆一下类里定义的方法的几种属性,分别是public,private,protected 对了,private! 那么能否把构造函数搞成私有的,那么外面不久一直不能用了吗 经过搜索,发现这个语法上是成立的,这样第一步就实现了 外部的第一次构造不知道你们大一学的怎么样,大一讲到的类的方法要是加上static就能被外界使用 通过这个方法就能实现操作类的实现与使用 我的想法是,搞个判断,比如我加一个新的static bool is=0,来...</div></div></div></a></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/ZestfulYK-blog/images/avatar.png" onerror="this.onerror=null;this.src='/ZestfulYK-blog/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">ZestfulYK</div><div class="author-info-description">这是ZestfulYK的博客网站,求关注</div><div class="site-data"><a href="/ZestfulYK-blog/archives/"><div class="headline">文章</div><div class="length-num">70</div></a><a href="/ZestfulYK-blog/tags/"><div class="headline">标签</div><div class="length-num">13</div></a><a href="/ZestfulYK-blog/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/zestfulyk"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/zestfulyk" target="_blank" title="Github"><i class="fab fa-github" style="color: #24292e;"></i></a><a class="social-icon" href="https://space.bilibili.com/3546771233966592?spm_id_from=333.1007.0.0.0" target="_blank" title="Bilibili"><i class="fab fa-bilibili" style="color: #00A1D6;"></i></a><a class="social-icon" href="mailto:717056060@qq.com" target="_blank" title="Email"><i class="fas fa-envelope" style="color: #4a7dbe;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">若博客中的文章有问题,请及时发邮件告诉我</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2026/12/11/java%E9%94%99%E9%A2%98%E5%AD%A6%E4%B9%A0/" title="java错题学习">java错题学习</a><time datetime="2026-12-11T03:23:22.000Z" title="发表于 2026-12-11 11:23:22">2026-12-11</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2026/11/18/CCPC%E8%8D%86%E5%B7%9E%E5%9B%9E%E9%A1%BE/" title="CCPC荆州回顾">CCPC荆州回顾</a><time datetime="2026-11-18T12:45:06.000Z" title="发表于 2026-11-18 20:45:06">2026-11-18</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2026/11/05/%E7%AE%97%E6%B3%95%E6%8C%91%E6%88%98%E8%B5%9B2026-11-5/" title="算法挑战赛2026.11.5 · 程序员节与画橙子(Hard Version)">算法挑战赛2026.11.5 · 程序员节与画橙子(Hard Version)</a><time datetime="2026-11-05T12:00:00.000Z" title="发表于 2026-11-05 20:00:00">2026-11-05</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2026/11/04/ICPC%E6%AD%A6%E6%B1%89%E7%AB%99%E5%9B%9E%E9%A1%BE/" title="ICPC武汉站回顾">ICPC武汉站回顾</a><time datetime="2026-11-04T14:15:50.000Z" title="发表于 2026-11-04 22:15:50">2026-11-04</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2026/10/29/ICPC%E8%A5%BF%E5%AE%89%E7%AB%99%E5%9B%9E%E9%A1%BE/" title="ICPC西安站回顾">ICPC西安站回顾</a><time datetime="2026-10-29T10:33:30.000Z" title="发表于 2026-10-29 18:33:30">2026-10-29</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By ZestfulYK</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.0.0</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.2</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/ZestfulYK-blog/js/utils.js?v=5.5.2"></script><script src="/ZestfulYK-blog/js/main.js?v=5.5.2"></script><div class="js-pjax"></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/ZestfulYK-blog/js/search/local-search.js?v=5.5.2"></script></div></div></body></html>
