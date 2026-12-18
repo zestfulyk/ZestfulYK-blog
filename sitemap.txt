@@ -1,3 +1,4 @@
+https://zestfulyk.github.io/ZestfulYK-blog/friends/index.html
 https://zestfulyk.github.io/ZestfulYK-blog/2026/12/11/java%E9%94%99%E9%A2%98%E5%AD%A6%E4%B9%A0/
 https://zestfulyk.github.io/ZestfulYK-blog/2026/11/05/%E7%AE%97%E6%B3%95%E6%8C%91%E6%88%98%E8%B5%9B2026-11-5/
 https://zestfulyk.github.io/ZestfulYK-blog/2026/11/18/CCPC%E8%8D%86%E5%B7%9E%E5%9B%9E%E9%A1%BE/
@@ -6,7 +7,6 @@ https://zestfulyk.github.io/ZestfulYK-blog/2026/10/29/ICPC%E8%A5%BF%E5%AE%89%E7%
 https://zestfulyk.github.io/ZestfulYK-blog/2026/10/08/3-style%E7%AE%80%E5%8C%96%E7%89%88Orozco/
 https://zestfulyk.github.io/ZestfulYK-blog/2026/10/21/%E7%BA%BF%E6%AE%B5%E6%A0%91%E8%BF%9B%E9%98%B6%E7%AC%94%E8%AE%B02/
 https://zestfulyk.github.io/ZestfulYK-blog/2025/10/24/%E6%88%91%E8%BF%99%E5%AD%A6%E6%9C%9F%E7%8A%AF%E8%BF%87%E7%9A%84%E5%94%90/
-https://zestfulyk.github.io/ZestfulYK-blog/friends/index.html
 https://zestfulyk.github.io/ZestfulYK-blog/2026/10/22/java4/
 https://zestfulyk.github.io/ZestfulYK-blog/2026/10/21/%E6%A8%A1%E6%9D%BF%E5%8D%B7%E7%A7%AF/
 https://zestfulyk.github.io/ZestfulYK-blog/2026/10/16/%E7%BA%BF%E6%AE%B5%E6%A0%91%E8%BF%9B%E9%98%B6%E7%AC%94%E8%AE%B01/
