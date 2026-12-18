@@ -45,3 +45,9 @@ layout: page
 - 简介: ?
 
 - 链接: [Luoshanya的博客](https://www.yjhtest.xyz/)
+
+---
+
+- wangif
+- 简介: ACM大手
+- 链接：[wangif的博客](https://blog.wangif424.top/)
