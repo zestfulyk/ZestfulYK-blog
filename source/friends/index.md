@@ -50,4 +50,16 @@ layout: page
 
 - wangif
 - 简介: ACM大手
-- 链接：[wangif的博客](https://blog.wangif424.top/)
+- 链接: [wangif的博客](https://blog.wangif424.top/)
+
+---
+
+- t1anz
+- 简介: 
+- 链接: [t1anz的博客](https://t1anz.top/)
+
+---
+
+- zhul
+- 简介: 
+- 链接: [t1anz的博客](https://zhul.in/)
