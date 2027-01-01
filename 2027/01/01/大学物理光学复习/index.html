@@ -1,0 +1,491 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>大学物理光学复习 | ZestfulYK的Blog</title><meta name="author" content="ZestfulYK"><meta name="copyright" content="ZestfulYK"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="首先不同的光,指频率不同 光程$L&#x3D;nr$ 也就是如果这些事件光是在空气中走的话,应该走过多少距离 公式如上,$n$表示折射率,$r$是实际距离,如果在非空气中也是直接取这段距离 所以根据这个也可以得到,显然在相同时间内,光程是一样的,因为都是折合到空气中计算 设真空中的光速为$c$，波长为$lambda_0$。 进入折射率为$n$的介质后： v&#x3D;\frac{c}{n}\lambda&#x3D;\frac{">
+<meta property="og:type" content="article">
+<meta property="og:title" content="大学物理光学复习">
+<meta property="og:url" content="https://zestfulyk.github.io/ZestfulYK-blog/2027/01/01/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%85%89%E5%AD%A6%E5%A4%8D%E4%B9%A0/index.html">
+<meta property="og:site_name" content="ZestfulYK的Blog">
+<meta property="og:description" content="首先不同的光,指频率不同 光程$L&#x3D;nr$ 也就是如果这些事件光是在空气中走的话,应该走过多少距离 公式如上,$n$表示折射率,$r$是实际距离,如果在非空气中也是直接取这段距离 所以根据这个也可以得到,显然在相同时间内,光程是一样的,因为都是折合到空气中计算 设真空中的光速为$c$，波长为$lambda_0$。 进入折射率为$n$的介质后： v&#x3D;\frac{c}{n}\lambda&#x3D;\frac{">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://zestfulyk.github.io/ZestfulYK-blog/images/avatar.png">
+<meta property="article:published_time" content="2027-01-01T14:59:29.000Z">
+<meta property="article:modified_time" content="2027-01-01T14:59:54.570Z">
+<meta property="article:author" content="ZestfulYK">
+<meta property="article:tag" content="大学物理">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://zestfulyk.github.io/ZestfulYK-blog/images/avatar.png"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "大学物理光学复习",
+  "url": "https://zestfulyk.github.io/ZestfulYK-blog/2027/01/01/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%85%89%E5%AD%A6%E5%A4%8D%E4%B9%A0/",
+  "image": "https://zestfulyk.github.io/ZestfulYK-blog/images/avatar.png",
+  "datePublished": "2027-01-01T14:59:29.000Z",
+  "dateModified": "2027-01-01T14:59:54.570Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "ZestfulYK",
+      "url": "https://zestfulyk.github.io/ZestfulYK-blog"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/ZestfulYK-blog/images/avatar.png"><link rel="canonical" href="https://zestfulyk.github.io/ZestfulYK-blog/2027/01/01/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%85%89%E5%AD%A6%E5%A4%8D%E4%B9%A0/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="stylesheet" href="/ZestfulYK-blog/css/index.css?v=5.5.2"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/ZestfulYK-blog/',
+  algolia: undefined,
+  localSearch: {"path":"/ZestfulYK-blog/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.12.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '大学物理光学复习',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.0.0"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/ZestfulYK-blog/images/avatar.png" onerror="this.onerror=null;this.src='/ZestfulYK-blog/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/ZestfulYK-blog/archives/"><div class="headline">文章</div><div class="length-num">73</div></a><a href="/ZestfulYK-blog/tags/"><div class="headline">标签</div><div class="length-num">15</div></a><a href="/ZestfulYK-blog/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/friends/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/ZestfulYK-blog/"><span class="site-name">ZestfulYK的Blog</span></a><a class="nav-page-title" href="/ZestfulYK-blog/"><span class="site-name">大学物理光学复习</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/friends/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/ZestfulYK-blog/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">大学物理光学复习</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2027-01-01T14:59:29.000Z" title="发表于 2027-01-01 22:59:29">2027-01-01</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2027-01-01T14:59:54.570Z" title="更新于 2027-01-01 22:59:54">2027-01-01</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><p>首先不同的光,指频率不同</p>
+<h1 id="光程"><a href="#光程" class="headerlink" title="光程"></a>光程</h1><p>$L=nr$</p>
+<p>也就是如果这些事件光是在空气中走的话,应该走过多少距离</p>
+<p>公式如上,$n$表示折射率,$r$是实际距离,如果在非空气中也是直接取这段距离</p>
+<p>所以根据这个也可以得到,显然在相同时间内,光程是一样的,因为都是折合到空气中计算</p>
+<p>设真空中的光速为$c$，波长为$lambda_0$。</p>
+<p>进入折射率为$n$的介质后：</p>
+<script type="math/tex; mode=display">v=\frac{c}{n}</script><script type="math/tex; mode=display">\lambda=\frac{\lambda_0}{n}</script><script type="math/tex; mode=display">f=f_0</script><p>改变光速和波长</p>
+<h1 id="光的干涉"><a href="#光的干涉" class="headerlink" title="光的干涉"></a>光的干涉</h1><p>显然,这里是可以使用波的干涉做的</p>
+<p>结论还是一样的,套公式算那个位置的</p>
+<h2 id="光强的叠加"><a href="#光强的叠加" class="headerlink" title="光强的叠加"></a>光强的叠加</h2><p>公式:<script type="math/tex">I=I_1+I_2+2\sqrt{I_1I_2}\cos\Delta\varphi</script></p>
+<h2 id="杨氏双缝干涉"><a href="#杨氏双缝干涉" class="headerlink" title="杨氏双缝干涉"></a>杨氏双缝干涉</h2><figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">双缝                  屏幕</span><br><span class="line">S₁ ●                   │</span><br><span class="line">↕    ╲                 │ P</span><br><span class="line">d     ─────────────────●</span><br><span class="line">↕    /                 │ ↕ x</span><br><span class="line">S₂ ●                   ● O</span><br><span class="line">←──────── D ────────────→</span><br></pre></td></tr></table></figure>
+<p>光程差<script type="math/tex">\delta=d\sin\theta\approx\frac{dx}{D}</script></p>
+<h3 id="相邻条纹间距"><a href="#相邻条纹间距" class="headerlink" title="相邻条纹间距"></a>相邻条纹间距</h3><p>这个既是相同条纹之间的间距</p>
+<script type="math/tex; mode=display">\Delta x=\frac{D\lambda}{d}</script><p><strong>整个双缝干涉最重要的公式</strong></p>
+<h3 id="第-k-级明纹位置"><a href="#第-k-级明纹位置" class="headerlink" title="第$k$级明纹位置"></a>第$k$级明纹位置</h3><script type="math/tex; mode=display">x_k=k\frac{D\lambda}{d}</script><p>即:<script type="math/tex">x_k=k\Delta x</script></p>
+<p>其中 $k=0,\pm1,\pm2,\dots$</p>
+<h3 id="暗纹位置"><a href="#暗纹位置" class="headerlink" title="暗纹位置"></a>暗纹位置</h3><script type="math/tex; mode=display">x=(k+\frac12)\frac{D\lambda}{d}</script><p>其中$k$为整数。</p>
+<p>如果问的是从中央开始，某一侧的第$m$条暗纹，则距离为:</p>
+<script type="math/tex; mode=display">x_m=(m-\frac12)\Delta x</script><p>因为第一条暗纹距离中央明纹只有半个条纹间距。</p>
+<h3 id="使用玻璃盖住一个缝"><a href="#使用玻璃盖住一个缝" class="headerlink" title="使用玻璃盖住一个缝"></a>使用玻璃盖住一个缝</h3><p>这个简单,相当于有一个走的多了</p>
+<p>根据开头学会的光程公式,得到多出来的波长数是:</p>
+<script type="math/tex; mode=display">N=\frac{(n-1)e}{\lambda}</script><p>根据$\Delta x$的计算公式,显然和$\lambda$是成正比的,而这个$\lambda$其实就是光程差</p>
+<p>所以光程差每增一个波长,$\Delta x$就增加一个,也就是会医用一个波长</p>
+<p>然后由于光程差为0的点现在会更靠近玻璃侧,所以往玻璃侧移动</p>
+<p>移动光源,相当于增加一个初始光程差,所以和前面结论相反</p>
+<p>总结论就是<script type="math/tex">\frac{s}{\Delta x}=\frac{\text{光程差}}{\lambda}</script></p>
+<script type="math/tex; mode=display">\frac{s}{\Delta x}=\frac{(n-1)h}{\lambda}</script><p>这个就是盖住一个缝的情况了</p>
+<script type="math/tex; mode=display">\frac{s}{\Delta x}=\frac{\frac Dd\Delta\delta}{\frac Dd\lambda}</script><p>此处约掉了,后面的公式中根本没有这一层转换,所以其实本质是一样的,唯一有区别的是光程差的计算</p>
+<h2 id="迈克耳孙干涉仪对比"><a href="#迈克耳孙干涉仪对比" class="headerlink" title="迈克耳孙干涉仪对比"></a>迈克耳孙干涉仪对比</h2><p>使用分光镜,让其中一束光多走一些,这样就可以人为的制造光程差</p>
+<p>仅此而已</p>
+<p>然后依旧是每多一个$\lambda$就移动一个条纹</p>
+<script type="math/tex; mode=display">\frac{s}{\Delta x}\lambda=2nh</script><h1 id="半波损失"><a href="#半波损失" class="headerlink" title="半波损失"></a>半波损失</h1><p><strong>从小折射率射向大折射率，反射光发生半波损失</strong></p>
+<p>半波损失等效于：<script type="math/tex">\text{附加相位差}=\pi</script><br>或者：<script type="math/tex">\text{附加光程差}=\frac{\lambda}{2}</script><br>这里发生半波损失的当然是反射光,这个前面就提到过了</p>
+<h1 id="薄膜干涉"><a href="#薄膜干涉" class="headerlink" title="薄膜干涉"></a>薄膜干涉</h1><p>首先最简单的情况,空气-薄膜-空气</p>
+<p>然后要是发生了两次的半波损失那么就是相当于相位增加了$2\pi$等效于没有损失</p>
+<p>然后就是注意这里的光程差课迈克耳孙干涉仪一样需要算两倍就行了</p>
+<p>折射定律:</p>
+<script type="math/tex; mode=display">n_1\sin i=n_2\sin r</script><p>然后要是给定的不是直射的,需要自己算出实际的距离</p>
+<script type="math/tex; mode=display">\delta=2ne\cos r+\text{附加光程差}</script><p>这里不是除以是因为外部还有一个偏差,但是GPT说目前试卷中没出现这个,先不管</p>
+<h1 id="劈尖干涉"><a href="#劈尖干涉" class="headerlink" title="劈尖干涉"></a>劈尖干涉</h1><p>这个高中还是初中就有了,简单</p>
+<figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">            /|上玻璃板</span><br><span class="line">          ╱  |</span><br><span class="line">        ╱    │</span><br><span class="line">      ╱      │</span><br><span class="line">    ╱        │ e</span><br><span class="line">   ╱  空气膜  │</span><br><span class="line"> ╱θ          │</span><br><span class="line">O────────────A 下玻璃板</span><br><span class="line">←───── x ────→</span><br><span class="line">      棱边</span><br></pre></td></tr></table></figure>
+<p>x表示到棱边的距离,e表示该位置的薄膜厚度,n折射率,e薄膜角</p>
+<p>根据等价无穷小<script type="math/tex">\tan\theta\approx\sin\theta\approx\theta</script><br>所以(<strong>弧度制</strong>)：<script type="math/tex">e=x\theta</script><br>直接可以算出光程差就是$2e$了</p>
+<p>然后注意真正的光程差还包括半波损失的部分,所以需要把那个也考虑进去</p>
+<p>然后也是0123个波长是增强</p>
+<p>由于只有下表面会半波损失,所以玻璃接触的位置是暗纹</p>
+<p>然后推导底面上的薄膜间隔距离</p>
+<p>首先光程差是<script type="math/tex">L=2xn\theta+\frac\lambda2</script><br>下一条光程差得多$\lambda$</p>
+<p>所以得到<script type="math/tex">\Delta x=\frac{\lambda}{2n\theta}</script></p>
+<h2 id="工件凹凸判断"><a href="#工件凹凸判断" class="headerlink" title="工件凹凸判断"></a>工件凹凸判断</h2><p><strong>同一条干涉条纹上的各点，对应的薄膜厚度相同</strong></p>
+<p>所以如果工件凹陷，该处空气层会变厚。</p>
+<p>为了找到原来相同的膜厚，就必须向原本更薄的地方移动</p>
+<p>或者使用以前学过的结论,往小头凸就是凹陷,大头突起</p>
+<p>凹凸计算?那不是和前面的都一样,还是因为条纹间距和光程差是成正比的,所以相当于计算多了多少条纹间距,再乘以波长得到光程差,最后再倒回去得到真实距离就行了</p>
+<p>因此,假设偏移了s,间距还是取$\Delta x$,那么</p>
+<script type="math/tex; mode=display">2ne=\frac{s}{\Delta x}\lambda</script><h1 id="牛顿环"><a href="#牛顿环" class="headerlink" title="牛顿环"></a>牛顿环</h1><p>e是空气膜厚度,r是半径,R是平凸透镜球面的曲率半径</p>
+<script type="math/tex; mode=display">e\approx\frac{r^2}{2R}</script><p>所以可以据此推导明环和暗环的半径,然后此处注意还是存在半波损失</p>
+<p>所以经过推导得到,暗环的条件是:</p>
+<script type="math/tex; mode=display">r_k=\sqrt{\frac{k\lambda R}{n}}</script><h3 id="牛顿环并不等间距"><a href="#牛顿环并不等间距" class="headerlink" title="牛顿环并不等间距"></a>牛顿环并不等间距</h3><p>因为：</p>
+<script type="math/tex; mode=display">r_k\propto\sqrt{k}</script><p>因此半径的平方又是均匀的,但是没什么用</p>
+<p>然后依旧是想方设法玩弄装置,这个的话很好类比,自行推导就行</p>
+<p>移动透镜还是使用前面提到的方法</p>
+<h1 id="单缝衍射"><a href="#单缝衍射" class="headerlink" title="单缝衍射"></a>单缝衍射</h1><p>又称<strong>单缝夫琅禾费衍射</strong></p>
+<figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">                          会聚透镜        屏幕</span><br><span class="line"></span><br><span class="line">平行光  → → →    ┃   ╲                     │</span><br><span class="line">平行光  → → →    ┃    ╲      ()            │</span><br><span class="line">平行光  → → →    ↕ a    ──── () ─────────● O</span><br><span class="line">平行光  → → →    ┃    ╱      ()            │</span><br><span class="line">平行光  → → →    ┃   ╱                     │</span><br><span class="line">                              ←──── f ────→</span><br></pre></td></tr></table></figure>
+<ul>
+<li>$a$：单缝宽度。</li>
+<li>$f$：透镜焦距。</li>
+<li>$\theta$：衍射角。</li>
+<li>$\lambda$：光的波长。</li>
+<li>$x$：屏幕上某条纹到中央的距离。</li>
+</ul>
+<p>其中,<strong>最大</strong>光程差是<script type="math/tex">a\sin \theta</script><br>大致就是和杨氏双缝干涉一起记忆,两个公式的原理差不多</p>
+<p>装置的中间是亮纹,但是结论和前面的不一样</p>
+<p>因为,单缝衍射的条纹是多条光叠加起来得到的,结论和前面的相反</p>
+<p>只有中间是亮的是和前面一样的,这里正整数倍的都是暗条纹</p>
+<p>非整数倍的才是亮条纹,注意此处,第一级亮条纹选择的是1.5波长处</p>
+<p>并且此处的亮条纹是非整数倍还是近似得到的</p>
+<h2 id="计算条纹距离"><a href="#计算条纹距离" class="headerlink" title="计算条纹距离"></a>计算条纹距离</h2><p>此处依旧使用等价无穷小的知识</p>
+<p>计算公式靠这个,还是比较好记忆的</p>
+<script type="math/tex; mode=display">x=f\tan\theta=f\sin\theta</script><p>然后带入前面的亮暗公式就行了</p>
+<h3 id="第-k-级暗纹的位置"><a href="#第-k-级暗纹的位置" class="headerlink" title="第 k 级暗纹的位置"></a>第 k 级暗纹的位置</h3><script type="math/tex; mode=display">x_k\approx\frac{kf\lambda}{a}</script><h3 id="第k级明纹的位置"><a href="#第k级明纹的位置" class="headerlink" title="第k级明纹的位置"></a>第k级明纹的位置</h3><script type="math/tex; mode=display">x_k\approx\frac{(2k+1)f\lambda}{2a}</script><h2 id="中央明纹宽度"><a href="#中央明纹宽度" class="headerlink" title="中央明纹宽度"></a>中央明纹宽度</h2><p>因此中央明纹的总宽度为：</p>
+<script type="math/tex; mode=display">\Delta x=\frac{2f\lambda}{a}</script><p>中央明纹的角宽度近似为：</p>
+<script type="math/tex; mode=display">\Delta\theta\approx\frac{2\lambda}{a}</script><h2 id="半波带法"><a href="#半波带法" class="headerlink" title="半波带法"></a>半波带法</h2><p>将缝隙划分成多个光程差为$\frac 2\lambda$的区域,这样偶数个时,刚好互相抵消,就得到了前面所说的结论</p>
+<p>那么前面得到的最大光程差能划分为<script type="math/tex">N=\frac{a\sin\theta}{\frac2\lambda}</script><br>所以每个半波带的长度是<script type="math/tex">\frac aN</script></p>
+<h3 id="为什么离中央越远，明纹亮度越小？"><a href="#为什么离中央越远，明纹亮度越小？" class="headerlink" title="为什么离中央越远，明纹亮度越小？"></a>为什么离中央越远，明纹亮度越小？</h3><p>根据半波带法，单缝衍射的各级次明纹近似对应奇数个半波带。随着衍射级次增大，半波带的数量增加，每个半波带的面积减小。相邻半波带发出的光振动两两抵消后，剩余一个未抵消的半波带。由于剩余半波带的面积越来越小，合振幅减小，因此明纹亮度逐渐降低。</p>
+<h3 id="为什么声音容易发生明显衍射，而光不容易？"><a href="#为什么声音容易发生明显衍射，而光不容易？" class="headerlink" title="为什么声音容易发生明显衍射，而光不容易？"></a>为什么声音容易发生明显衍射，而光不容易？</h3><p>衍射现象的明显程度与波长和障碍物尺寸的相对大小有关。当障碍物或孔的尺寸与波长相近时，衍射现象比较明显。声波的波长通常与日常生活中障碍物的尺寸相近，而可见光的波长很短，远小于普通障碍物的尺寸，因此声波的衍射容易观察到，光波的衍射通常不明显。</p>
+<h3 id="单缝太宽或者太窄会怎样？"><a href="#单缝太宽或者太窄会怎样？" class="headerlink" title="单缝太宽或者太窄会怎样？"></a>单缝太宽或者太窄会怎样？</h3><div class="table-container">
+<table>
+<thead>
+<tr>
+<th>情况</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$a\gg\lambda$</td>
+<td>衍射角很小，普通实验条件下条纹可能过密而难以分辨</td>
+</tr>
+<tr>
+<td>$a&lt;\lambda$</td>
+<td>第一级暗纹都无法形成，因此没有完整的明暗交替条纹</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>第二种情况可以用公式解释：<script type="math/tex">\sin\theta=\frac{\lambda}{a}>1</script><br>显然不存在这样的角度。</p>
+<p>注意，缝非常窄时衍射依然很明显，只是观察不到通常的多级明暗条纹。</p>
+<h1 id="光栅衍射"><a href="#光栅衍射" class="headerlink" title="光栅衍射"></a>光栅衍射</h1><p>可以把光栅理解成大量等间距排列的狭缝</p>
+<figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">透光    不透光    透光    不透光    透光</span><br><span class="line"> ↓       ↓       ↓       ↓       ↓</span><br><span class="line">│  │████████│  │████████│  │</span><br><span class="line">←a→ ←── b ──→</span><br><span class="line">←──── d ────→</span><br></pre></td></tr></table></figure>
+<ul>
+<li>$a$：透光缝宽度。</li>
+<li>$b$：不透光部分宽度。</li>
+<li>$d$：光栅常数，即相邻透光缝的中心间距。</li>
+</ul>
+<script type="math/tex; mode=display">d\sin\theta=k\lambda</script><p>由这个可以得到光栅最高级次</p>
+<p>对于能够投射到前方屏幕上的谱线，要求：<script type="math/tex">|\sin\theta|<1</script><br>因此：<script type="math/tex">|k|<\frac{d}{\lambda}</script><br>找出满足条件的最大整数即可。</p>
+<p>注意是<strong>严格小于</strong></p>
+<h1 id="光栅缺级"><a href="#光栅缺级" class="headerlink" title="光栅缺级"></a>光栅缺级</h1><p>光栅由大量单缝组成，所以实际光强同时受到两种效应影响：</p>
+<ul>
+<li>多缝干涉决定主极大的位置。</li>
+<li>单缝衍射决定这些位置能有多亮。</li>
+</ul>
+<p>如果某个光栅主极大恰好落在单缝衍射的暗纹位置，那么这个亮纹就会消失。</p>
+<h3 id="却级公式"><a href="#却级公式" class="headerlink" title="却级公式"></a>却级公式</h3><p>光栅主极大满足：<script type="math/tex">d\sin\theta=k\lambda</script><br>单缝暗纹满足：<script type="math/tex">a\sin\theta=m\lambda</script><br>其中$m$是非零整数。</p>
+<p>两式相除：<script type="math/tex">\frac{d}{a}=\frac{k}{m}</script><br>得到：<script type="math/tex">k=m\frac{d}{a}</script><br>或者：<script type="math/tex">\frac{ka}{d}\text{ 为非零整数时，第 }k\text{ 级缺级}</script><br>后面的题目只不过建立在这个基础之上,但是不会变形很多,只会提到有多少线,多少缺级</p>
+<h2 id="主极大亮条纹"><a href="#主极大亮条纹" class="headerlink" title="主极大亮条纹"></a>主极大亮条纹</h2><p>首先算出里中间最近的缺级位置,也就是k最接近0的那一个,中间的几个记作主极大亮条纹</p>
+<p>所以得到<script type="math/tex">|k|<\frac da</script></p>
+<h2 id="光栅斜入射"><a href="#光栅斜入射" class="headerlink" title="光栅斜入射"></a>光栅斜入射</h2><p>设 $i$ 为入射角,那么</p>
+<script type="math/tex; mode=display">d(\sin i+\sin\theta)=k\lambda</script><p>斜入射求最高级次和前面一样,计算$\sin\theta$的范围来约束$k$就行了</p>
+<h2 id="使用不同的光"><a href="#使用不同的光" class="headerlink" title="使用不同的光"></a>使用不同的光</h2><p>假设在同一位置产生主极大,那么衍射角一样</p>
+<script type="math/tex; mode=display">d\sin\theta=k_1\lambda_1</script><script type="math/tex; mode=display">d\sin\theta=k_2\lambda_2</script><h1 id="圆孔衍射与光学仪器的分辨本领"><a href="#圆孔衍射与光学仪器的分辨本领" class="headerlink" title="圆孔衍射与光学仪器的分辨本领"></a>圆孔衍射与光学仪器的分辨本领</h1><p>最小分辨角<script type="math/tex">\theta_{\min}=1.22\frac{\lambda}{D}</script></p>
+<ul>
+<li>$D$：圆孔直径，例如人眼瞳孔直径、望远镜物镜直径。</li>
+<li>$\lambda$：波长。</li>
+<li>$\theta_{\min}$：最小分辨角，单位为弧度。</li>
+</ul>
+<p>注意是角度越小越好,因为显然我们希望能分辨清更近的两个点</p>
+<h2 id="计算最远能分辨清的距离"><a href="#计算最远能分辨清的距离" class="headerlink" title="计算最远能分辨清的距离"></a>计算最远能分辨清的距离</h2><p>也就是说,在这个距离之下,这两个点的距离还是在前面提到的$\theta$之上的</p>
+<p>然后依旧掏出等价无穷小,所以得到<script type="math/tex">\frac lS=1.22\frac\lambda D</script><br>同理,也可以求距离为S时,还没能看清多少的距离</p>
+<h1 id="光的偏振"><a href="#光的偏振" class="headerlink" title="光的偏振"></a>光的偏振</h1><h2 id="偏振片与马吕斯定律"><a href="#偏振片与马吕斯定律" class="headerlink" title="偏振片与马吕斯定律"></a>偏振片与马吕斯定律</h2><div class="table-container">
+<table>
+<thead>
+<tr>
+<th>光的类型</th>
+<th>振动方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>自然光</td>
+<td>各个方向振动强度相同</td>
+</tr>
+<tr>
+<td>线偏振光（平面偏振光）</td>
+<td>只有一个振动方向</td>
+</tr>
+<tr>
+<td>部分偏振光</td>
+<td>各个方向都有，但某个方向更强</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>偏振片有一个<strong>透振轴</strong>，只允许沿这个方向的振动分量通过。</p>
+<p><strong>无论什么光通过理想偏振片，出来的光都是沿该片透振轴振动的线偏振光。</strong></p>
+<h3 id="自然光通过偏振片"><a href="#自然光通过偏振片" class="headerlink" title="自然光通过偏振片"></a>自然光通过偏振片</h3><script type="math/tex; mode=display">I=\frac{I_0}{2}</script><p>直接减半，与偏振片的方向无关。</p>
+<h3 id="线偏振光通过偏振片"><a href="#线偏振光通过偏振片" class="headerlink" title="线偏振光通过偏振片"></a>线偏振光通过偏振片</h3><script type="math/tex; mode=display">I=I_0\cos^2\theta</script><p>这就是<strong>马吕斯定律</strong>。</p>
+<p>其中 $\theta$ 是入射光振动方向与偏振片透振轴的夹角。</p>
+<p>注意这里的 $\theta$ 算的时和上一个偏振片的关系,或者当前偏振光的方向</p>
+<h2 id="布儒斯特定律"><a href="#布儒斯特定律" class="headerlink" title="布儒斯特定律"></a>布儒斯特定律</h2><p>当出现如下关键词说明需要使用这个</p>
+<ul>
+<li>反射光为完全偏振光</li>
+<li>反射光为线偏振光（自然光入射）</li>
+<li>起偏角</li>
+<li>布儒斯特角</li>
+<li>反射光与折射光垂直</li>
+</ul>
+<p>光从折射率为 $n_1$ 的介质射入折射率为 $n_2$ 的介质。</p>
+<script type="math/tex; mode=display">\tan i_B=\frac{n_2}{n_1}</script><p>同时满足：<script type="math/tex">i_B+r=90^\circ</script></p>
+<p>其中：</p>
+<ul>
+<li>$i_B$ 为入射角，即起偏角。</li>
+<li>$r$ 为折射角。</li>
+</ul>
+<p><strong>记忆方法：射到哪里，哪里的折射率放分子。</strong></p>
+<h2 id="偏振光的画图题"><a href="#偏振光的画图题" class="headerlink" title="偏振光的画图题"></a>偏振光的画图题</h2><p>当自然光以布儒斯特角入射时：</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>光线</th>
+<th>偏振状态</th>
+<th>电场振动方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入射光</td>
+<td>自然光</td>
+<td>各方向均匀</td>
+</tr>
+<tr>
+<td>反射光</td>
+<td>完全偏振光</td>
+<td>垂直于入射面</td>
+</tr>
+<tr>
+<td>折射光</td>
+<td>部分偏振光</td>
+<td>平行于入射面的分量更多</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>入射面就是入射光线和法线构成的平面，通常就是题目的纸面。</p>
+<ul>
+<li><strong>点 <code>·</code></strong> 表示垂直于纸面的振动。</li>
+<li><strong>短划 <code>—</code></strong> 表示平行于纸面的振动，短划应垂直于对应光线。</li>
+</ul>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>光线</th>
+<th>怎么画</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入射光</td>
+<td>点和划一样多</td>
+</tr>
+<tr>
+<td>反射光</td>
+<td>全是点</td>
+</tr>
+<tr>
+<td>折射光</td>
+<td>划多点少</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>这个部分可以看22年试卷的17题,但是目前也就发现这么一道,反正两秒能学会,还是看一下最好</p>
+<h2 id="部分偏振光的计算"><a href="#部分偏振光的计算" class="headerlink" title="部分偏振光的计算"></a>部分偏振光的计算</h2><p>如果一束光由自然光和线偏振光混合而成，分别记为 (I_N) 和 (I_P)。</p>
+<p>旋转偏振片时：<script type="math/tex">I_{\max}=\frac{I_N}{2}+I_P</script></p>
+<script type="math/tex; mode=display">I_{\min}=\frac{I_N}{2}</script><p>因为自然光始终通过一半，线偏振光可以全部通过，也可以完全被挡住。</p>
+<p>例如最大光强是最小光强的5倍。</p>
+<script type="math/tex; mode=display">\frac{I_N/2+I_P}{I_N/2}=5</script><p>解得：<script type="math/tex">I_N:I_P=1:2</script></p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://zestfulyk.github.io/ZestfulYK-blog">ZestfulYK</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://zestfulyk.github.io/ZestfulYK-blog/2027/01/01/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%85%89%E5%AD%A6%E5%A4%8D%E4%B9%A0/">https://zestfulyk.github.io/ZestfulYK-blog/2027/01/01/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%85%89%E5%AD%A6%E5%A4%8D%E4%B9%A0/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://zestfulyk.github.io/ZestfulYK-blog" target="_blank">ZestfulYK的Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/ZestfulYK-blog/tags/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/">大学物理</a></div><div class="post-share"><div class="social-share" data-image="/ZestfulYK-blog/images/avatar.png" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related" href="/ZestfulYK-blog/2027/01/01/%E6%AF%9B%E6%A6%82%E9%87%8D%E7%82%B9/" title="毛概重点"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">毛概重点</div></div><div class="info-2"><div class="info-item-1">声明此内容完全由AI结合老师上课所划的重点整理而成,AI还是太好用了 毛概复习背诵资料10 组必背题　·　3 道材料题　·　选择题易混点　·　冲高分再记　·　考前 5 分钟自测 时间紧就按这个顺序背　先背第一部分 10 组题的粗体句，再合上资料口述第二部分的 3 道材料题，最后扫一遍第三部分的选择题。第四部分留给有余力的时候。 老师在补充重点里反复提醒，主观题要先写全大点，选择题覆盖全书。下面把照片里圈框的 11 个标题合成 10 组，邓小平理论的两问放在一起。粗体是闭卷时要先写出来的词句，其余解释帮你把每点展开一两句。分层是复习建议，材料题按老师给的方向拟写。  一、必须掌握｜照片里的 10 组题01　马克思主义中国化时代化的内涵是什么？立足中国国情和时代特点，坚持把马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合，解决中国革命、建设、改革中的实际问题，回答时代提出的重大理论和实践课题，创造新的理论成果。 问“具体包含哪三层意思”时，接着写下面三点。  用理论解决中国问题。运用马克思主义的立场、观点和方法，观察时代、把握时代、引领时代。 把中国经验上升为理论。总...</div></div></div></a><a class="pagination-related" href="/ZestfulYK-blog/2027/01/01/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E6%B3%A2%E7%9B%B8%E5%85%B3%E5%A4%8D%E4%B9%A0/" title="大学物理波相关复习"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">大学物理波相关复习</div></div><div class="info-2"><div class="info-item-1">初相,速度公式x=A\cos(\omega t+\varphi)\omega=\frac{2\pi}{T}=2\pi fv=-A\omega\sin(\omega t+\varphi)a=-\omega^2x带入$t=0$ x_0=A\cos\varphiv_0=-A\omega\sin\varphi弹簧振子\omega=\sqrt{\frac{k}{m}}T=2\pi\sqrt{\frac{m}{k}}f=\frac{1}{2\pi}\sqrt{\frac{k}{m}}其中：  k：弹簧劲度系数，单位 N/m。 m：物体质量，单位 kg。 T：周期。 f：频率。实际上只需要背第一个公式，剩下两个通过上一轮的知识就可以得到。k\propto\frac1L振幅无关  挂上物体,得到,所以这里也能看出k和l成反比$\Delta l$ 是静止平衡时的伸长量 mg=k\Delta l所以：k=\frac{mg}{\Delta l}代入周期公式还能得到：T=2\pi\sqrt{\frac{\Delta l}{g}}     连接方式 等效劲度系数     并联 $k=k_1+k_2$   ...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/ZestfulYK-blog/2027/01/01/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E6%B3%A2%E7%9B%B8%E5%85%B3%E5%A4%8D%E4%B9%A0/" title="大学物理波相关复习"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2027-01-01</div><div class="info-item-2">大学物理波相关复习</div></div><div class="info-2"><div class="info-item-1">初相,速度公式x=A\cos(\omega t+\varphi)\omega=\frac{2\pi}{T}=2\pi fv=-A\omega\sin(\omega t+\varphi)a=-\omega^2x带入$t=0$ x_0=A\cos\varphiv_0=-A\omega\sin\varphi弹簧振子\omega=\sqrt{\frac{k}{m}}T=2\pi\sqrt{\frac{m}{k}}f=\frac{1}{2\pi}\sqrt{\frac{k}{m}}其中：  k：弹簧劲度系数，单位 N/m。 m：物体质量，单位 kg。 T：周期。 f：频率。实际上只需要背第一个公式，剩下两个通过上一轮的知识就可以得到。k\propto\frac1L振幅无关  挂上物体,得到,所以这里也能看出k和l成反比$\Delta l$ 是静止平衡时的伸长量 mg=k\Delta l所以：k=\frac{mg}{\Delta l}代入周期公式还能得到：T=2\pi\sqrt{\frac{\Delta l}{g}}     连接方式 等效劲度系数     并联 $k=k_1+k_2$   ...</div></div></div></a></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/ZestfulYK-blog/images/avatar.png" onerror="this.onerror=null;this.src='/ZestfulYK-blog/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">ZestfulYK</div><div class="author-info-description">这是ZestfulYK的博客网站,求关注</div><div class="site-data"><a href="/ZestfulYK-blog/archives/"><div class="headline">文章</div><div class="length-num">73</div></a><a href="/ZestfulYK-blog/tags/"><div class="headline">标签</div><div class="length-num">15</div></a><a href="/ZestfulYK-blog/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/zestfulyk"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/zestfulyk" target="_blank" title="Github"><i class="fab fa-github" style="color: #24292e;"></i></a><a class="social-icon" href="https://space.bilibili.com/3546771233966592?spm_id_from=333.1007.0.0.0" target="_blank" title="Bilibili"><i class="fab fa-bilibili" style="color: #00A1D6;"></i></a><a class="social-icon" href="mailto:717056060@qq.com" target="_blank" title="Email"><i class="fas fa-envelope" style="color: #4a7dbe;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">若博客中的文章有问题,请及时发邮件告诉我</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%89%E7%A8%8B"><span class="toc-number">1.</span> <span class="toc-text">光程</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%89%E7%9A%84%E5%B9%B2%E6%B6%89"><span class="toc-number">2.</span> <span class="toc-text">光的干涉</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%89%E5%BC%BA%E7%9A%84%E5%8F%A0%E5%8A%A0"><span class="toc-number">2.1.</span> <span class="toc-text">光强的叠加</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9D%A8%E6%B0%8F%E5%8F%8C%E7%BC%9D%E5%B9%B2%E6%B6%89"><span class="toc-number">2.2.</span> <span class="toc-text">杨氏双缝干涉</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%9B%B8%E9%82%BB%E6%9D%A1%E7%BA%B9%E9%97%B4%E8%B7%9D"><span class="toc-number">2.2.1.</span> <span class="toc-text">相邻条纹间距</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC-k-%E7%BA%A7%E6%98%8E%E7%BA%B9%E4%BD%8D%E7%BD%AE"><span class="toc-number">2.2.2.</span> <span class="toc-text">第$k$级明纹位置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9A%97%E7%BA%B9%E4%BD%8D%E7%BD%AE"><span class="toc-number">2.2.3.</span> <span class="toc-text">暗纹位置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BD%BF%E7%94%A8%E7%8E%BB%E7%92%83%E7%9B%96%E4%BD%8F%E4%B8%80%E4%B8%AA%E7%BC%9D"><span class="toc-number">2.2.4.</span> <span class="toc-text">使用玻璃盖住一个缝</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%88%E5%85%8B%E8%80%B3%E5%AD%99%E5%B9%B2%E6%B6%89%E4%BB%AA%E5%AF%B9%E6%AF%94"><span class="toc-number">2.3.</span> <span class="toc-text">迈克耳孙干涉仪对比</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8D%8A%E6%B3%A2%E6%8D%9F%E5%A4%B1"><span class="toc-number">3.</span> <span class="toc-text">半波损失</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E8%96%84%E8%86%9C%E5%B9%B2%E6%B6%89"><span class="toc-number">4.</span> <span class="toc-text">薄膜干涉</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8A%88%E5%B0%96%E5%B9%B2%E6%B6%89"><span class="toc-number">5.</span> <span class="toc-text">劈尖干涉</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B7%A5%E4%BB%B6%E5%87%B9%E5%87%B8%E5%88%A4%E6%96%AD"><span class="toc-number">5.1.</span> <span class="toc-text">工件凹凸判断</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E7%89%9B%E9%A1%BF%E7%8E%AF"><span class="toc-number">6.</span> <span class="toc-text">牛顿环</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%89%9B%E9%A1%BF%E7%8E%AF%E5%B9%B6%E4%B8%8D%E7%AD%89%E9%97%B4%E8%B7%9D"><span class="toc-number">6.0.1.</span> <span class="toc-text">牛顿环并不等间距</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%8D%95%E7%BC%9D%E8%A1%8D%E5%B0%84"><span class="toc-number">7.</span> <span class="toc-text">单缝衍射</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9D%A1%E7%BA%B9%E8%B7%9D%E7%A6%BB"><span class="toc-number">7.1.</span> <span class="toc-text">计算条纹距离</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC-k-%E7%BA%A7%E6%9A%97%E7%BA%B9%E7%9A%84%E4%BD%8D%E7%BD%AE"><span class="toc-number">7.1.1.</span> <span class="toc-text">第 k 级暗纹的位置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%ACk%E7%BA%A7%E6%98%8E%E7%BA%B9%E7%9A%84%E4%BD%8D%E7%BD%AE"><span class="toc-number">7.1.2.</span> <span class="toc-text">第k级明纹的位置</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%AD%E5%A4%AE%E6%98%8E%E7%BA%B9%E5%AE%BD%E5%BA%A6"><span class="toc-number">7.2.</span> <span class="toc-text">中央明纹宽度</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%8A%E6%B3%A2%E5%B8%A6%E6%B3%95"><span class="toc-number">7.3.</span> <span class="toc-text">半波带法</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E7%A6%BB%E4%B8%AD%E5%A4%AE%E8%B6%8A%E8%BF%9C%EF%BC%8C%E6%98%8E%E7%BA%B9%E4%BA%AE%E5%BA%A6%E8%B6%8A%E5%B0%8F%EF%BC%9F"><span class="toc-number">7.3.1.</span> <span class="toc-text">为什么离中央越远，明纹亮度越小？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A3%B0%E9%9F%B3%E5%AE%B9%E6%98%93%E5%8F%91%E7%94%9F%E6%98%8E%E6%98%BE%E8%A1%8D%E5%B0%84%EF%BC%8C%E8%80%8C%E5%85%89%E4%B8%8D%E5%AE%B9%E6%98%93%EF%BC%9F"><span class="toc-number">7.3.2.</span> <span class="toc-text">为什么声音容易发生明显衍射，而光不容易？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8D%95%E7%BC%9D%E5%A4%AA%E5%AE%BD%E6%88%96%E8%80%85%E5%A4%AA%E7%AA%84%E4%BC%9A%E6%80%8E%E6%A0%B7%EF%BC%9F"><span class="toc-number">7.3.3.</span> <span class="toc-text">单缝太宽或者太窄会怎样？</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%89%E6%A0%85%E8%A1%8D%E5%B0%84"><span class="toc-number">8.</span> <span class="toc-text">光栅衍射</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%89%E6%A0%85%E7%BC%BA%E7%BA%A7"><span class="toc-number">9.</span> <span class="toc-text">光栅缺级</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8D%B4%E7%BA%A7%E5%85%AC%E5%BC%8F"><span class="toc-number">9.0.1.</span> <span class="toc-text">却级公式</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%BB%E6%9E%81%E5%A4%A7%E4%BA%AE%E6%9D%A1%E7%BA%B9"><span class="toc-number">9.1.</span> <span class="toc-text">主极大亮条纹</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%89%E6%A0%85%E6%96%9C%E5%85%A5%E5%B0%84"><span class="toc-number">9.2.</span> <span class="toc-text">光栅斜入射</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BD%BF%E7%94%A8%E4%B8%8D%E5%90%8C%E7%9A%84%E5%85%89"><span class="toc-number">9.3.</span> <span class="toc-text">使用不同的光</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%9C%86%E5%AD%94%E8%A1%8D%E5%B0%84%E4%B8%8E%E5%85%89%E5%AD%A6%E4%BB%AA%E5%99%A8%E7%9A%84%E5%88%86%E8%BE%A8%E6%9C%AC%E9%A2%86"><span class="toc-number">10.</span> <span class="toc-text">圆孔衍射与光学仪器的分辨本领</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%80%E8%BF%9C%E8%83%BD%E5%88%86%E8%BE%A8%E6%B8%85%E7%9A%84%E8%B7%9D%E7%A6%BB"><span class="toc-number">10.1.</span> <span class="toc-text">计算最远能分辨清的距离</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%85%89%E7%9A%84%E5%81%8F%E6%8C%AF"><span class="toc-number">11.</span> <span class="toc-text">光的偏振</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%81%8F%E6%8C%AF%E7%89%87%E4%B8%8E%E9%A9%AC%E5%90%95%E6%96%AF%E5%AE%9A%E5%BE%8B"><span class="toc-number">11.1.</span> <span class="toc-text">偏振片与马吕斯定律</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%87%AA%E7%84%B6%E5%85%89%E9%80%9A%E8%BF%87%E5%81%8F%E6%8C%AF%E7%89%87"><span class="toc-number">11.1.1.</span> <span class="toc-text">自然光通过偏振片</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BA%BF%E5%81%8F%E6%8C%AF%E5%85%89%E9%80%9A%E8%BF%87%E5%81%8F%E6%8C%AF%E7%89%87"><span class="toc-number">11.1.2.</span> <span class="toc-text">线偏振光通过偏振片</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B8%83%E5%84%92%E6%96%AF%E7%89%B9%E5%AE%9A%E5%BE%8B"><span class="toc-number">11.2.</span> <span class="toc-text">布儒斯特定律</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%81%8F%E6%8C%AF%E5%85%89%E7%9A%84%E7%94%BB%E5%9B%BE%E9%A2%98"><span class="toc-number">11.3.</span> <span class="toc-text">偏振光的画图题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%83%A8%E5%88%86%E5%81%8F%E6%8C%AF%E5%85%89%E7%9A%84%E8%AE%A1%E7%AE%97"><span class="toc-number">11.4.</span> <span class="toc-text">部分偏振光的计算</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2027/01/01/%E6%AF%9B%E6%A6%82%E9%87%8D%E7%82%B9/" title="毛概重点">毛概重点</a><time datetime="2027-01-01T15:02:24.000Z" title="发表于 2027-01-01 23:02:24">2027-01-01</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2027/01/01/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%85%89%E5%AD%A6%E5%A4%8D%E4%B9%A0/" title="大学物理光学复习">大学物理光学复习</a><time datetime="2027-01-01T14:59:29.000Z" title="发表于 2027-01-01 22:59:29">2027-01-01</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2027/01/01/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E6%B3%A2%E7%9B%B8%E5%85%B3%E5%A4%8D%E4%B9%A0/" title="大学物理波相关复习">大学物理波相关复习</a><time datetime="2027-01-01T13:05:50.000Z" title="发表于 2027-01-01 21:05:50">2027-01-01</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2026/12/11/java%E9%94%99%E9%A2%98%E5%AD%A6%E4%B9%A0/" title="java错题学习">java错题学习</a><time datetime="2026-12-11T03:23:22.000Z" title="发表于 2026-12-11 11:23:22">2026-12-11</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/ZestfulYK-blog/2026/11/18/CCPC%E8%8D%86%E5%B7%9E%E5%9B%9E%E9%A1%BE/" title="CCPC荆州回顾">CCPC荆州回顾</a><time datetime="2026-11-18T12:45:06.000Z" title="发表于 2026-11-18 20:45:06">2026-11-18</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2027 By ZestfulYK</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.0.0</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.2</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/ZestfulYK-blog/js/utils.js?v=5.5.2"></script><script src="/ZestfulYK-blog/js/main.js?v=5.5.2"></script><div class="js-pjax"><script>(() => {
+  const loadMathjax = () => {
+    if (!window.MathJax) {
+      window.MathJax = {
+        loader: {
+          load: [
+            // Four font extension packages (optional)
+            //- '[tex]/bbm',
+            //- '[tex]/bboldx',
+            //- '[tex]/dsfont',
+            '[tex]/mhchem'
+          ],
+          paths: {
+            'mathjax-newcm': '[mathjax]/../@mathjax/mathjax-newcm-font',
+
+            //- // Four font extension packages (optional)
+            //- 'mathjax-bbm-extension': '[mathjax]/../@mathjax/mathjax-bbm-font-extension',
+            //- 'mathjax-bboldx-extension': '[mathjax]/../@mathjax/mathjax-bboldx-font-extension',
+            //- 'mathjax-dsfont-extension': '[mathjax]/../@mathjax/mathjax-dsfont-font-extension',
+            'mathjax-mhchem-extension': '[mathjax]/../@mathjax/mathjax-mhchem-font-extension'
+          }
+        },
+        output: {
+          font: 'mathjax-newcm',
+        },
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          tags: 'none',
+          packages: {
+            '[+]': [
+              'mhchem'
+            ]
+          }
+        },
+        chtml: {
+          scale: 1.1
+        },
+        options: {
+          enableMenu: true,
+          menuOptions: {
+            settings: {
+              enrich: false  // Turn off Braille and voice narration text automatic generation
+            }
+          },
+          renderActions: {
+            findScript: [10, doc => {
+              for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+                const display = !!node.type.match(/; *mode=display/)
+                const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+                const text = document.createTextNode('')
+                node.parentNode.replaceChild(text, node)
+                math.start = {node: text, delim: '', n: 0}
+                math.end = {node: text, delim: '', n: 0}
+                doc.math.push(math)
+              }
+            }, '']
+          }
+        }
+      }
+
+      const script = document.createElement('script')
+      script.src = 'https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.min.js'
+      script.id = 'MathJax-script'
+      script.async = true
+      document.head.appendChild(script)
+    } else {
+      MathJax.startup.document.state(0)
+      MathJax.texReset()
+      MathJax.typesetPromise()
+    }
+  }
+
+  btf.addGlobalFn('encrypt', loadMathjax, 'mathjax')
+  window.pjax ? loadMathjax() : window.addEventListener('load', loadMathjax)
+})()</script></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/ZestfulYK-blog/js/search/local-search.js?v=5.5.2"></script></div></div></body></html>
